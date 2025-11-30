@@ -1,0 +1,56 @@
+/* display: blook  مفيش حاجه جمبه علي نفس السطر  h b div 
+display: inline  معايا في نفس السطر  a span  مينفعش معاهم ولا طول ولا عرض 
+display: inline-plok  تنفع احط جمبها حاجات ع السطر + طول وعرض 
+______
+display flax  هيحول الفليكس كونتينير مرين يمن شمال فوق تحت 
+display gaid 
+display none 
+
+
+.contener-1{
+    display: inline-block
+}
+.contener-2{
+  display: grid;
+  grid-template-columns:auto auto auto auto auto
+}
+
+
+.contener-3{ 
+    width: 200pc;
+    height: 200px;
+    background-color: black;
+    display: none;
+
+}
+    */
+ul {display: flex;
+gap: 16px;
+list-style: none;
+}
+.navbar{
+  display: flex;
+  justify-content: space-between;
+   align-items: center;
+   
+}
+.nav-right{
+  display: flex;
+   align-items: center;
+}
+
+.nav-lainls a{
+  text-decoration: none;
+}
+.col-6 .main .row{
+  display: flex;
+}
+
+body header nav  ::before{
+  content: '';
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  background-image: url("./img/Star\ 3.png");
+  
+}
